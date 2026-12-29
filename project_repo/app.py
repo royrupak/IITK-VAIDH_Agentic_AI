@@ -11,7 +11,26 @@ from agent import ProposedLegalAgent
 from core.orchestrator import TaskOrchestrator
 from core.tools import VAIDHCorpusTools
 
-DATA_DIR = Path(os.environ.get("VAIDH_DATA_DIR", r"E:\PERSONALPROJECT\AIML_PROJECT\AGENTICAI\IITKANPUR\VAIDH_Agentic_AI_Data_230"))
+#DATA_DIR = Path(os.environ.get("VAIDH_DATA_DIR", r"E:\PERSONALPROJECT\AIML_PROJECT\AGENTICAI\IITKANPUR\VAIDH_Agentic_AI_Data_230"))
+BASE_DIR = Path(__file__).resolve().parent
+
+def resolve_data_dir() -> Path:
+    env_dir = os.environ.get("VAIDH_DATA_DIR")
+    if env_dir and Path(env_dir).exists():
+        return Path(env_dir)
+    for candidate in (
+        BASE_DIR.parent / "VAIDH_Agentic_AI_Data_230",
+        BASE_DIR / "VAIDH_Agentic_AI_Data_230",
+        BASE_DIR / "data",
+    ):
+        if candidate.exists():
+            return candidate
+    return BASE_DIR.parent / "VAIDH_Agentic_AI_Data_230"
+
+DATA_DIR = resolve_data_dir()
+
+
+
 LOG_DIR = Path("experiment_logs")
 
 st.set_page_config(page_title="Mehta & Rao Legal — Agentic AI Assistant", layout="wide")

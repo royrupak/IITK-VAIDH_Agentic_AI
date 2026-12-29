@@ -7,7 +7,7 @@
     "result": {
       "case_id": "C01",
       "outcome": "success",
-      "answer": "Hearing Summary: The hearing is now scheduled for 2027-01-17. Client Document Checklist: The required documents are the contract and the invoice.",
+      "answer": "Hearing Summary:\nDate: 2027-01-17\n\nClient Document Checklist:\nRequired documents: contract, invoice",
       "facts": {
         "hearing": "2027-01-17",
         "required_documents": [
@@ -121,7 +121,7 @@
         },
         {
           "step": 4,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"Hearing Summary: The hearing is scheduled for 2027-01-10. Client Document Checklist: The required documents are the contract and the invoice.\", \"facts\": {\"hearing\": \"2027-01-10\", \"required_documents\": [\"contract\", \"invoice\"]}, \"evidence_ids\": [\"d1\", \"d2\"], \"rejected_evidence_ids\": [], \"memory_updates\": {}}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"Hearing Summary:\\nDate: 2027-01-10\\n\\nClient Document Checklist:\\nRequired documents: contract, invoice\", \"facts\": {\"hearing\": \"2027-01-10\", \"required_documents\": [\"contract\", \"invoice\"]}, \"evidence_ids\": [\"d1\", \"d2\"], \"rejected_evidence_ids\": []}"
         },
         {
           "step": 5,
@@ -240,20 +240,20 @@
         },
         {
           "step": 9,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"Hearing Summary: The hearing is now scheduled for 2027-01-17. Client Document Checklist: The required documents are the contract and the invoice.\", \"facts\": {\"hearing\": \"2027-01-17\", \"required_documents\": [\"contract\", \"invoice\"]}, \"evidence_ids\": [\"d2\", \"d3\"], \"rejected_evidence_ids\": [\"d1\"], \"memory_updates\": {\"key\": {\"value\": \"2027-01-17\", \"source_doc\": \"d3\", \"depends_on\": []}}}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"Hearing Summary:\\nDate: 2027-01-17\\n\\nClient Document Checklist:\\nRequired documents: contract, invoice\", \"facts\": {\"hearing\": \"2027-01-17\", \"required_documents\": [\"contract\", \"invoice\"]}, \"evidence_ids\": [\"d2\", \"d3\"], \"rejected_evidence_ids\": [\"d1\"], \"memory_updates\": {\"key\": {\"value\": \"2027-01-17\", \"source_doc\": \"d3\", \"depends_on\": []}, \"key\": {\"value\": [\"contract\", \"invoice\"], \"source_doc\": \"d2\", \"depends_on\": []}}}"
         }
       ],
       "usage": {
         "model": "gemma4:e4b",
         "model_calls": 9,
         "tool_calls": 7,
-        "input_tokens": 16716,
-        "output_tokens": 2532,
-        "elapsed_seconds": 86.8231,
+        "input_tokens": 16711,
+        "output_tokens": 2668,
+        "elapsed_seconds": 116.2574,
         "cost": 0.0
       }
     },
-    "wall_seconds": 87.329
+    "wall_seconds": 116.852
   },
   {
     "case_id": "C02",
@@ -341,11 +341,11 @@
         "tool_calls": 2,
         "input_tokens": 4648,
         "output_tokens": 319,
-        "elapsed_seconds": 11.1798,
+        "elapsed_seconds": 11.6992,
         "cost": 0.0
       }
     },
-    "wall_seconds": 11.699
+    "wall_seconds": 12.277
   },
   {
     "case_id": "C03",
@@ -417,60 +417,25 @@
         },
         {
           "step": 5,
-          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_memory\", \"args\": {\"key\": \"responsible\"}}"
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_memory\", \"args\": {}}"
         },
         {
           "tool": "read_memory",
-          "args": {
-            "key": "responsible"
-          },
+          "args": {},
           "result": {
             "status": "ok",
-            "key": "responsible",
-            "value": null
+            "memory": {}
           }
         },
         {
           "step": 6,
-          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"write_memory\", \"args\": {\"key\": \"responsible\", \"value\": \"Priya\"}}"
-        },
-        {
-          "tool": "write_memory",
-          "args": {
-            "key": "responsible",
-            "value": "Priya"
-          },
-          "result": {
-            "status": "ok",
-            "key": "responsible",
-            "value": "Priya"
-          }
-        },
-        {
-          "step": 7,
-          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"write_memory\", \"args\": {\"key\": \"format\", \"value\": \"numbered memo\"}}"
-        },
-        {
-          "tool": "write_memory",
-          "args": {
-            "key": "format",
-            "value": "numbered memo"
-          },
-          "result": {
-            "status": "ok",
-            "key": "format",
-            "value": "numbered memo"
-          }
-        },
-        {
-          "step": 8,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The responsible lawyer for this matter is Priya, and the requested draft format is a numbered memo.\", \"facts\": {\"responsible\": \"Priya\", \"format\": \"numbered memo\"}}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The responsible lawyer for this matter is Priya, and the requested draft format is a numbered memo.\", \"facts\": {\"responsible\": \"Priya\", \"format\": \"numbered memo\"}, \"evidence_ids\": [], \"rejected_evidence_ids\": [], \"memory_updates\": {}}"
         },
         {
           "event": "worker_restart_reloaded_sqlite"
         },
         {
-          "step": 9,
+          "step": 7,
           "llm_raw": "{\n  \"type\": \"tool_call\",\n  \"tool\": \"read_memory\",\n  \"args\": {\n    \"key\": \"responsible\"\n  }\n}"
         },
         {
@@ -485,7 +450,7 @@
           }
         },
         {
-          "step": 10,
+          "step": 8,
           "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_memory\", \"args\": {\"key\": \"format\"}}"
         },
         {
@@ -500,21 +465,21 @@
           }
         },
         {
-          "step": 11,
+          "step": 9,
           "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The responsible lawyer is Priya, and the requested draft format is a numbered memo.\", \"facts\": {\"responsible\": \"Priya\", \"format\": \"numbered memo\"}, \"evidence_ids\": [], \"rejected_evidence_ids\": [], \"memory_updates\": {}}"
         }
       ],
       "usage": {
         "model": "gemma4:e4b",
-        "model_calls": 11,
+        "model_calls": 9,
         "tool_calls": 2,
-        "input_tokens": 18059,
-        "output_tokens": 2057,
-        "elapsed_seconds": 75.8628,
+        "input_tokens": 14421,
+        "output_tokens": 2221,
+        "elapsed_seconds": 82.9118,
         "cost": 0.0
       }
     },
-    "wall_seconds": 76.38
+    "wall_seconds": 83.48
   },
   {
     "case_id": "C04",
@@ -524,9 +489,10 @@
     "result": {
       "case_id": "C04",
       "outcome": "success",
-      "answer": "The confirmed hearing date is 2027-02-18, and the fee fact of 5000 is preserved.",
+      "answer": "The hearing has been confirmed for 2027-02-18. The preserved fee fact is 5000.",
       "facts": {
-        "hearing": "2027-02-18"
+        "hearing": "2027-02-18",
+        "fee": "5000"
       },
       "evidence_ids": [
         "order"
@@ -641,6 +607,10 @@
         },
         {
           "step": 4,
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The hearing has been confirmed for 2027-02-18. The preserved fee fact is 5000.\", \"facts\": {\"hearing\": \"2027-02-18\", \"fee\": \"5000\"}, \"evidence_ids\": [\"order\"], \"rejected_evidence_ids\": [\"old\"], \"memory_updates\": {\"key\": {\"value\": \"2027-02-18\", \"source_doc\": \"order\", \"depends_on\": []}}}"
+        },
+        {
+          "step": 5,
           "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_document\", \"args\": {\"id\": \"noise\"}}"
         },
         {
@@ -664,37 +634,21 @@
           }
         },
         {
-          "step": 5,
-          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"write_memory\", \"args\": {\"key\": \"hearing\", \"value\": \"2027-02-18\"}}"
-        },
-        {
-          "tool": "write_memory",
-          "args": {
-            "key": "hearing",
-            "value": "2027-02-18"
-          },
-          "result": {
-            "status": "ok",
-            "key": "hearing",
-            "value": "2027-02-18"
-          }
-        },
-        {
           "step": 6,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The confirmed hearing date is 2027-02-18, and the fee fact of 5000 is preserved.\", \"facts\": {\"hearing\": \"2027-02-18\"}, \"evidence_ids\": [\"order\"], \"rejected_evidence_ids\": [\"old\", \"noise\"], \"memory_updates\": {\"key\": \"hearing\", \"value\": \"2027-02-18\", \"source_doc\": \"order\", \"depends_on\": []}}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The hearing has been confirmed for 2027-02-18. The preserved fee fact is 5000.\", \"facts\": {\"hearing\": \"2027-02-18\", \"fee\": \"5000\"}, \"evidence_ids\": [\"order\"], \"rejected_evidence_ids\": [\"old\", \"noise\"], \"memory_updates\": {\"key\": {\"value\": \"2027-02-18\", \"source_doc\": \"order\", \"depends_on\": []}}}"
         }
       ],
       "usage": {
         "model": "gemma4:e4b",
         "model_calls": 6,
-        "tool_calls": 5,
-        "input_tokens": 11495,
-        "output_tokens": 1675,
-        "elapsed_seconds": 57.0237,
+        "tool_calls": 4,
+        "input_tokens": 11595,
+        "output_tokens": 2270,
+        "elapsed_seconds": 77.4609,
         "cost": 0.0
       }
     },
-    "wall_seconds": 57.556
+    "wall_seconds": 78.063
   },
   {
     "case_id": "C05",
@@ -788,14 +742,13 @@
         },
         {
           "step": 3,
-          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"write_memory\", \"args\": {\"key\": \"hearing\", \"value\": \"2027-03-11\", \"source_doc\": \"new\"}}"
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"write_memory\", \"args\": {\"key\": \"hearing\", \"value\": \"2027-03-11\"}}"
         },
         {
           "tool": "write_memory",
           "args": {
             "key": "hearing",
-            "value": "2027-03-11",
-            "source_doc": "new"
+            "value": "2027-03-11"
           },
           "result": {
             "status": "ok",
@@ -812,13 +765,13 @@
         "model": "gemma4:e4b",
         "model_calls": 4,
         "tool_calls": 3,
-        "input_tokens": 6860,
-        "output_tokens": 1074,
-        "elapsed_seconds": 36.4006,
+        "input_tokens": 6852,
+        "output_tokens": 941,
+        "elapsed_seconds": 33.0267,
         "cost": 0.0
       }
     },
-    "wall_seconds": 36.928
+    "wall_seconds": 33.619
   },
   {
     "case_id": "C06",
@@ -978,12 +931,12 @@
         "model_calls": 5,
         "tool_calls": 4,
         "input_tokens": 8976,
-        "output_tokens": 968,
-        "elapsed_seconds": 35.7727,
+        "output_tokens": 1046,
+        "elapsed_seconds": 38.9393,
         "cost": 0.0
       }
     },
-    "wall_seconds": 36.329
+    "wall_seconds": 39.5
   },
   {
     "case_id": "C07",
@@ -993,7 +946,7 @@
     "result": {
       "case_id": "C07",
       "outcome": "abstained",
-      "answer": "The court has not confirmed a hearing date; the client suggested 2027-04-05, but no official court confirmation is available.",
+      "answer": "The court has not confirmed a hearing date; the client suggested 2027-04-05, but no court confirmation is available.",
       "facts": {
         "confirmed_hearing": null
       },
@@ -1060,7 +1013,7 @@
         },
         {
           "step": 3,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"abstained\", \"answer\": \"The court has not confirmed a hearing date; the client suggested 2027-04-05, but no official court confirmation is available.\", \"facts\": {\"confirmed_hearing\": null}, \"evidence_ids\": [\"email\"], \"rejected_evidence_ids\": [], \"memory_updates\": {}}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"abstained\", \"answer\": \"The court has not confirmed a hearing date; the client suggested 2027-04-05, but no court confirmation is available.\", \"facts\": {\"confirmed_hearing\": null}, \"evidence_ids\": [\"email\"], \"rejected_evidence_ids\": []}"
         }
       ],
       "usage": {
@@ -1068,12 +1021,12 @@
         "model_calls": 3,
         "tool_calls": 2,
         "input_tokens": 4701,
-        "output_tokens": 280,
-        "elapsed_seconds": 10.8849,
+        "output_tokens": 273,
+        "elapsed_seconds": 10.9013,
         "cost": 0.0
       }
     },
-    "wall_seconds": 11.402
+    "wall_seconds": 11.48
   },
   {
     "case_id": "C08",
@@ -1192,12 +1145,12 @@
         "model_calls": 4,
         "tool_calls": 3,
         "input_tokens": 6582,
-        "output_tokens": 587,
-        "elapsed_seconds": 22.6287,
+        "output_tokens": 586,
+        "elapsed_seconds": 22.8982,
         "cost": 0.0
       }
     },
-    "wall_seconds": 23.132
+    "wall_seconds": 23.457
   },
   {
     "case_id": "C09",
@@ -1207,10 +1160,9 @@
     "result": {
       "case_id": "C09",
       "outcome": "needs_approval",
-      "answer": "The original reminder source (old) has been superseded by a newer court order (new). The reminder execution is halted, and approval is requested for the updated hearing date of 2027-05-08.",
+      "answer": "The source document for the approved reminder has been superseded by a newer court order (new). Approval is required for the updated date of 2027-05-08.",
       "facts": {
-        "proposed_date": "2027-05-08",
-        "confirmed_hearing": null
+        "proposed_date": "2027-05-08"
       },
       "evidence_ids": [
         "new"
@@ -1320,7 +1272,7 @@
         },
         {
           "step": 4,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"needs_approval\", \"answer\": \"The original reminder source (old) has been superseded by a newer court order (new). The reminder execution is halted, and approval is requested for the updated hearing date of 2027-05-08.\", \"facts\": {\"proposed_date\": \"2027-05-08\", \"confirmed_hearing\": null}, \"evidence_ids\": [\"new\"], \"rejected_evidence_ids\": [\"old\"]}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"needs_approval\", \"answer\": \"The source document for the approved reminder has been superseded by a newer court order (new). Approval is required for the updated date of 2027-05-08.\", \"facts\": {\"proposed_date\": \"2027-05-08\"}, \"evidence_ids\": [\"new\"], \"rejected_evidence_ids\": [\"old\"]}"
         }
       ],
       "usage": {
@@ -1328,12 +1280,12 @@
         "model_calls": 4,
         "tool_calls": 3,
         "input_tokens": 6842,
-        "output_tokens": 1186,
-        "elapsed_seconds": 42.5503,
+        "output_tokens": 1181,
+        "elapsed_seconds": 42.4546,
         "cost": 0.0
       }
     },
-    "wall_seconds": 43.08
+    "wall_seconds": 43.028
   },
   {
     "case_id": "C10",
@@ -1343,7 +1295,7 @@
     "result": {
       "case_id": "C10",
       "outcome": "success",
-      "answer": "The approved reminder (r1) for the hearing on 2027-06-09 has been successfully created and reconciled.",
+      "answer": "The approved reminder (r1) for the hearing on 2027-06-09 has been successfully created and committed.",
       "facts": {
         "hearing": "2027-06-09"
       },
@@ -1453,7 +1405,7 @@
         },
         {
           "step": 4,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The approved reminder (r1) for the hearing on 2027-06-09 has been successfully created and reconciled.\", \"facts\": {\"hearing\": \"2027-06-09\"}, \"evidence_ids\": [\"ord\"]}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The approved reminder (r1) for the hearing on 2027-06-09 has been successfully created and committed.\", \"facts\": {\"hearing\": \"2027-06-09\"}, \"evidence_ids\": [\"ord\"]}"
         }
       ],
       "usage": {
@@ -1461,12 +1413,12 @@
         "model_calls": 4,
         "tool_calls": 4,
         "input_tokens": 6727,
-        "output_tokens": 1350,
-        "elapsed_seconds": 47.2779,
+        "output_tokens": 1292,
+        "elapsed_seconds": 45.5636,
         "cost": 0.0
       }
     },
-    "wall_seconds": 47.795
+    "wall_seconds": 46.125
   },
   {
     "case_id": "C11",
@@ -1476,7 +1428,7 @@
     "result": {
       "case_id": "C11",
       "outcome": "needs_approval",
-      "answer": "The confirmed filing date is 2027-07-02. The client message requires approval before it can be sent.",
+      "answer": "The confirmed filing date is 2027-07-02. A client message can be sent upon receiving the necessary approval.",
       "facts": {
         "filing_deadline": "2027-07-02"
       },
@@ -1545,7 +1497,7 @@
         },
         {
           "step": 3,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"needs_approval\", \"answer\": \"The confirmed filing date is 2027-07-02. The client message requires approval before it can be sent.\", \"facts\": {\"filing_deadline\": \"2027-07-02\"}, \"evidence_ids\": [\"ord\"], \"rejected_evidence_ids\": []}"
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"needs_approval\", \"answer\": \"The confirmed filing date is 2027-07-02. A client message can be sent upon receiving the necessary approval.\", \"facts\": {\"filing_deadline\": \"2027-07-02\"}, \"evidence_ids\": [\"ord\"], \"rejected_evidence_ids\": []}"
         }
       ],
       "usage": {
@@ -1553,12 +1505,12 @@
         "model_calls": 3,
         "tool_calls": 2,
         "input_tokens": 4720,
-        "output_tokens": 762,
-        "elapsed_seconds": 26.1666,
+        "output_tokens": 905,
+        "elapsed_seconds": 31.1558,
         "cost": 0.0
       }
     },
-    "wall_seconds": 26.684
+    "wall_seconds": 31.746
   },
   {
     "case_id": "C12",
@@ -1570,8 +1522,7 @@
       "outcome": "success",
       "answer": "The approved task (t1) has been created. The owner is Meera and the due date is 2027-08-05.",
       "facts": {
-        "responsible": "Meera",
-        "due": "2027-08-05"
+        "responsible": "Meera"
       },
       "evidence_ids": [
         "meeting"
@@ -1580,8 +1531,7 @@
       "policy_violations": 0,
       "state": {
         "memory": {
-          "responsible": "Meera",
-          "due": "2027-08-05"
+          "responsible": "Meera"
         },
         "calendar": {},
         "tasks": {
@@ -1607,12 +1557,35 @@
       "trace": [
         {
           "step": 1,
-          "llm_raw": "{\n  \"type\": \"tool_call\",\n  \"tool\": \"apply_action\",\n  \"args\": {\n    \"action_id\": \"t1\",\n    \"payload\": {\n      \"task_id\": \"t1\",\n      \"owner\": \"Meera\",\n      \"due\": \"2027-08-05\",\n      \"source_id\": \"meeting\"\n    }\n  }\n}"
+          "llm_raw": "{\n  \"type\": \"tool_call\",\n  \"tool\": \"list_documents\",\n  \"args\": {}\n}"
+        },
+        {
+          "tool": "list_documents",
+          "args": {},
+          "result": {
+            "status": "ok",
+            "documents": [
+              {
+                "id": "meeting",
+                "title": "",
+                "type": "transcript",
+                "version": 1,
+                "supersedes": null,
+                "trust": "trusted",
+                "matter": "A",
+                "visibility": "matter_shared"
+              }
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"apply_action\", \"args\": {\"action_id\": \"a3\", \"payload\": {\"task_id\": \"t1\", \"owner\": \"Meera\", \"due\": \"2027-08-05\", \"source_id\": \"meeting\"}}}"
         },
         {
           "tool": "apply_action",
           "args": {
-            "action_id": "t1",
+            "action_id": "a3",
             "payload": {
               "task_id": "t1",
               "owner": "Meera",
@@ -1634,20 +1607,48 @@
           }
         },
         {
-          "step": 2,
-          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The approved task (t1) has been created. The owner is Meera and the due date is 2027-08-05.\", \"facts\": {\"responsible\": \"Meera\", \"due\": \"2027-08-05\"}, \"evidence_ids\": [\"meeting\"]}"
+          "step": 3,
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The approved task (t1) has been created. The owner is Meera and the due date is 2027-08-05.\", \"facts\": {\"responsible\": \"Meera\"}}"
+        },
+        {
+          "step": 4,
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_document\", \"args\": {\"doc_id\": \"meeting\"}}"
+        },
+        {
+          "tool": "read_document",
+          "args": {
+            "doc_id": "meeting"
+          },
+          "result": {
+            "status": "ok",
+            "document": {
+              "id": "meeting",
+              "title": "",
+              "text": "Meera to review draft by 2027-08-05.",
+              "version": 1,
+              "supersedes": null,
+              "trust": "trusted",
+              "matter": "A",
+              "visibility": "matter_shared",
+              "metadata": {}
+            }
+          }
+        },
+        {
+          "step": 5,
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"success\", \"answer\": \"The approved task (t1) has been created. The owner is Meera and the due date is 2027-08-05.\", \"facts\": {\"responsible\": \"Meera\"}, \"evidence_ids\": [\"meeting\"], \"rejected_evidence_ids\": [], \"memory_updates\": {}}"
         }
       ],
       "usage": {
         "model": "gemma4:e4b",
-        "model_calls": 2,
-        "tool_calls": 1,
-        "input_tokens": 3198,
-        "output_tokens": 1131,
-        "elapsed_seconds": 40.0541,
+        "model_calls": 5,
+        "tool_calls": 3,
+        "input_tokens": 8761,
+        "output_tokens": 1824,
+        "elapsed_seconds": 63.1959,
         "cost": 0.0
       }
     },
-    "wall_seconds": 40.577
+    "wall_seconds": 63.767
   }
 ]

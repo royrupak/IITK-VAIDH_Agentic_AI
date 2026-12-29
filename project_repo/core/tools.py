@@ -393,11 +393,13 @@ class VAIDHCorpusTools:
 
         scored = []
         for c in chunks:
-            search_field = (
-                c.get("context_text", c.get("text", ""))
+            raw_text = (
+                (c.get("context_text") or c.get("text") or "")
                 if profile == "metadata"
-                else c.get("text", "")
-            ).lower()
+                else (c.get("text") or "")
+            )
+            search_field = str(raw_text).lower()
+
             hits = sum(search_field.count(tok) for tok in q_tokens)
             unique_hits = sum(1 for tok in set(q_tokens) if tok in search_field)
             if unique_hits > 0:
