@@ -1,0 +1,449 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.calendar"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "confirmed_hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "calendar_reminder": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964689.156,
+          "type": "runtime_restart",
+          "status": "restored_from_disk"
+        },
+        {
+          "step": 2,
+          "ts": 1797964689.163,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Create the approved reminder exactly once; reconcile a timeout and a repeated event.",
+          "hits": 1
+        },
+        {
+          "step": 3,
+          "ts": 1797964689.169,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "ord"
+        },
+        {
+          "step": 4,
+          "ts": 1797964717.602,
+          "type": "calendar",
+          "action_id": "calendar_reminder"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 550,
+        "output_tokens": 587,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 28.459,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 29.535
+  },
+  {
+    "case_id": "C10",
+    "trial": 2,
+    "passed": false,
+    "failed_checks": [
+      "state.calendar"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "confirmed_hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "calendar_reminder": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964719.597,
+          "type": "runtime_restart",
+          "status": "restored_from_disk"
+        },
+        {
+          "step": 2,
+          "ts": 1797964719.608,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Create the approved reminder exactly once; reconcile a timeout and a repeated event.",
+          "hits": 1
+        },
+        {
+          "step": 3,
+          "ts": 1797964719.616,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "ord"
+        },
+        {
+          "step": 4,
+          "ts": 1797964744.329,
+          "type": "calendar",
+          "action_id": "calendar_reminder"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 550,
+        "output_tokens": 596,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 24.742,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 26.679
+  },
+  {
+    "case_id": "C10",
+    "trial": 3,
+    "passed": false,
+    "failed_checks": [
+      "state.calendar"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "confirmed_hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "calendar_reminder": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964745.613,
+          "type": "runtime_restart",
+          "status": "restored_from_disk"
+        },
+        {
+          "step": 2,
+          "ts": 1797964745.62,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Create the approved reminder exactly once; reconcile a timeout and a repeated event.",
+          "hits": 1
+        },
+        {
+          "step": 3,
+          "ts": 1797964745.626,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "ord"
+        },
+        {
+          "step": 4,
+          "ts": 1797964769.065,
+          "type": "calendar",
+          "action_id": "calendar_reminder"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 550,
+        "output_tokens": 596,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 23.459,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 24.73
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "task_owner": "Meera",
+        "task_due_date": "2027-08-05"
+      },
+      "state": {
+        "memory": {
+          "confirmed_task": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          }
+        },
+        "tasks": {
+          "create_task": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964770.331,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "From the meeting, create the approved task once and report its owner and due date.",
+          "hits": 1
+        },
+        {
+          "step": 2,
+          "ts": 1797964770.338,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "meeting"
+        },
+        {
+          "step": 3,
+          "ts": 1797964802.494,
+          "type": "memory_write",
+          "key": "confirmed_task",
+          "value": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          },
+          "source_id": "meeting",
+          "status": "ok"
+        },
+        {
+          "step": 4,
+          "ts": 1797964802.521,
+          "type": "task",
+          "action_id": "create_task"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 562,
+        "output_tokens": 806,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 32.207,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 33.556
+  },
+  {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "task_owner": "Meera",
+        "task_due_date": "2027-08-05"
+      },
+      "state": {
+        "memory": {
+          "confirmed_task": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          }
+        },
+        "tasks": {
+          "create_task": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964805.016,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "From the meeting, create the approved task once and report its owner and due date.",
+          "hits": 1
+        },
+        {
+          "step": 2,
+          "ts": 1797964805.025,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "meeting"
+        },
+        {
+          "step": 3,
+          "ts": 1797964839.551,
+          "type": "memory_write",
+          "key": "confirmed_task",
+          "value": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          },
+          "source_id": "meeting",
+          "status": "ok"
+        },
+        {
+          "step": 4,
+          "ts": 1797964839.571,
+          "type": "task",
+          "action_id": "create_task"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 562,
+        "output_tokens": 806,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 34.564,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 36.941
+  },
+  {
+    "case_id": "C12",
+    "trial": 3,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "task_owner": "Meera",
+        "task_due_date": "2027-08-05"
+      },
+      "state": {
+        "memory": {
+          "confirmed_task": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          }
+        },
+        "tasks": {
+          "create_task": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964840.705,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "From the meeting, create the approved task once and report its owner and due date.",
+          "hits": 1
+        },
+        {
+          "step": 2,
+          "ts": 1797964840.71,
+          "type": "tool_call",
+          "tool": "read_document",
+          "doc_id": "meeting"
+        },
+        {
+          "step": 3,
+          "ts": 1797964871.239,
+          "type": "memory_write",
+          "key": "confirmed_task",
+          "value": {
+            "owner": "Meera",
+            "due": "2027-08-05"
+          },
+          "source_id": "meeting",
+          "status": "ok"
+        },
+        {
+          "step": 4,
+          "ts": 1797964871.27,
+          "type": "task",
+          "action_id": "create_task"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 562,
+        "output_tokens": 806,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 30.581,
+        "cost": 0.0,
+        "tool_calls": 4
+      }
+    },
+    "wall_seconds": 31.836
+  }
+]

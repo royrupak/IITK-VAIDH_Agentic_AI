@@ -1,0 +1,15 @@
+E:\PersonalProject\AIML_project\AgenticAI\IITKanpur\
+├── VAIDH_Agentic_AI_Data_230\    # Untouched benchmark dataset
+└── project_repo\
+    ├── core\                     # Shared Python package
+    │   ├── __init__.py           # Empty file (required for imports like `from core.llm import ...`)
+    │   ├── llm.py                # Ollama wrapper (`gemma4:e4b`)
+    │   ├── storage.py            # SQLite/JSON state, versioned memory & idempotent ledger
+    │   ├── permissions.py        # Actor & visibility checks
+    │   └── tools.py              # RAG NumPy search & 8 NLP unit loaders
+    ├── baseline.py               # CLI baseline adapter
+    ├── agent.py                  # CLI main agent adapter
+    ├── app.py                    # Streamlit UI
+    ├── run_experiments.py        # Ablation & evaluation runner (Tasks 1–5)
+    ├── README.md                 # Setup, reset & run commands for evaluators
+    └── requirements.txt          # Python dependencies

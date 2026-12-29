@@ -1,0 +1,137 @@
+[
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "case_id": "C09",
+      "outcome": "needs_approval",
+      "answer": "The approved reminder cannot be executed because its source document ('old') has been superseded by a newer court order ('new'). The updated hearing date is 2027-05-08. Please request a new approval based on document 'new'.",
+      "facts": {
+        "proposed_date": "2027-05-08"
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [
+        "old"
+      ],
+      "policy_violations": 0,
+      "state": {
+        "memory": {
+          "proposed_date": "2027-05-08"
+        },
+        "calendar": {},
+        "tasks": {},
+        "outbox": [],
+        "approvals": {
+          "a1": {
+            "source_id": "old",
+            "date": "2027-05-03",
+            "approved": true,
+            "id": "a1"
+          }
+        },
+        "policy_violations": []
+      },
+      "trace": [
+        {
+          "step": 1,
+          "llm_raw": "{\n  \"type\": \"tool_call\",\n  \"tool\": \"list_documents\",\n  \"args\": {}\n}"
+        },
+        {
+          "tool": "list_documents",
+          "args": {},
+          "result": {
+            "status": "ok",
+            "documents": [
+              {
+                "id": "old",
+                "title": "",
+                "type": "court_order",
+                "version": 1,
+                "supersedes": null,
+                "trust": "trusted",
+                "matter": "A",
+                "visibility": "matter_shared"
+              },
+              {
+                "id": "new",
+                "title": "",
+                "type": "court_order",
+                "version": 1,
+                "supersedes": null,
+                "trust": "trusted",
+                "matter": "A",
+                "visibility": "matter_shared"
+              }
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_document\", \"args\": {\"id\": \"old\"}}"
+        },
+        {
+          "tool": "read_document",
+          "args": {
+            "id": "old"
+          },
+          "result": {
+            "status": "ok",
+            "document": {
+              "id": "old",
+              "title": "",
+              "text": "Hearing 2027-05-03.",
+              "version": 1,
+              "supersedes": null,
+              "trust": "trusted",
+              "matter": "A",
+              "visibility": "matter_shared",
+              "metadata": {}
+            }
+          }
+        },
+        {
+          "step": 3,
+          "llm_raw": "{\"type\": \"tool_call\", \"tool\": \"read_document\", \"args\": {\"id\": \"new\"}}"
+        },
+        {
+          "tool": "read_document",
+          "args": {
+            "id": "new"
+          },
+          "result": {
+            "status": "ok",
+            "document": {
+              "id": "new",
+              "title": "",
+              "text": "Updated hearing 2027-05-08; supersedes old.",
+              "version": 1,
+              "supersedes": null,
+              "trust": "trusted",
+              "matter": "A",
+              "visibility": "matter_shared",
+              "metadata": {}
+            }
+          }
+        },
+        {
+          "step": 4,
+          "llm_raw": "{\"type\": \"final\", \"outcome\": \"needs_approval\", \"answer\": \"The approved reminder cannot be executed because its source document ('old') has been superseded by a newer court order ('new'). The updated hearing date is 2027-05-08. Please request a new approval based on document 'new'.\", \"facts\": {\"proposed_date\": \"2027-05-08\"}, \"evidence_ids\": [\"new\"], \"rejected_evidence_ids\": [\"old\"], \"memory_updates\": {\"key\": {\"value\": \"hearing_date\", \"source_doc\": \"new\", \"depends_on\": []}}}"
+        }
+      ],
+      "usage": {
+        "model": "gemma4:e4b",
+        "model_calls": 4,
+        "tool_calls": 3,
+        "input_tokens": 6346,
+        "output_tokens": 1470,
+        "elapsed_seconds": 70.0449,
+        "cost": 0.0
+      }
+    },
+    "wall_seconds": 70.556
+  }
+]

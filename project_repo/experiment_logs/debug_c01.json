@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.hearing",
+      "facts.required_documents",
+      "evidence_ids",
+      "evidence_ids",
+      "missing:state",
+      "missing:facts",
+      "missing:evidence_ids",
+      "missing:trace",
+      "missing:usage",
+      "trace.empty",
+      "policy_violations",
+      "missing:usage.input_tokens",
+      "missing:usage.output_tokens",
+      "missing:usage.model",
+      "missing:usage.elapsed_seconds",
+      "missing:usage.cost",
+      "usage.model_calls",
+      "usage.tool_calls"
+    ],
+    "result": {},
+    "wall_seconds": 0.518
+  }
+]

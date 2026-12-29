@@ -1,0 +1,7 @@
+experiment,variant,score,pass_rate,notes
+Task3_Investigation,plain+single_shot,"unique_docs=8, hops=0",0.8,"RAG profile=plain, strategy=single_shot"
+Task3_Investigation,plain+multi_hop,"unique_docs=8, hops=0",0.8,"RAG profile=plain, strategy=multi_hop"
+Task3_Investigation,plain+hypothesis_verify,"unique_docs=8, hops=0",0.8,"RAG profile=plain, strategy=hypothesis_verify"
+Task3_Investigation,metadata+single_shot,"unique_docs=9, hops=0",0.9,"RAG profile=metadata, strategy=single_shot"
+Task3_Investigation,metadata+multi_hop,"unique_docs=9, hops=0",0.9,"RAG profile=metadata, strategy=multi_hop"
+Task3_Investigation,metadata+hypothesis_verify,"unique_docs=9, hops=0",0.9,"RAG profile=metadata, strategy=hypothesis_verify"

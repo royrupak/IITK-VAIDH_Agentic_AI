@@ -1,0 +1,254 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmphkgbrbnn\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 8.736
+  },
+  {
+    "case_id": "C01",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpwd4sooz3\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 8.766
+  },
+  {
+    "case_id": "C01",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpqhgvxbgw\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 8.708
+  },
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpr6p47hy1\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.365
+  },
+  {
+    "case_id": "C02",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp3pidjbdc\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.357
+  },
+  {
+    "case_id": "C02",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpf1elgf2j\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.365
+  },
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpx7p7f912\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 9.516
+  },
+  {
+    "case_id": "C03",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpig__xarw\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 9.679
+  },
+  {
+    "case_id": "C03",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpho6gvtkg\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 9.602
+  },
+  {
+    "case_id": "C04",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpqa9t18an\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.394
+  },
+  {
+    "case_id": "C04",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpaqsg0x_0\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.377
+  },
+  {
+    "case_id": "C04",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpampt7oiu\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.384
+  },
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp0g41zxdc\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.853
+  },
+  {
+    "case_id": "C05",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpzi47grf6\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.834
+  },
+  {
+    "case_id": "C05",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp93xdgar3\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.836
+  },
+  {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpu23_nabq\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.515
+  },
+  {
+    "case_id": "C06",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpby076slw\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.476
+  },
+  {
+    "case_id": "C06",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp0wa1v9_i\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.483
+  },
+  {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpcbon9e0n\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 3.149
+  },
+  {
+    "case_id": "C07",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpzczf1lk3\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 3.071
+  },
+  {
+    "case_id": "C07",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpdlofkqgw\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 3.129
+  },
+  {
+    "case_id": "C08",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpn2vbg4i9\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.414
+  },
+  {
+    "case_id": "C08",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpqnfl7jhw\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.419
+  },
+  {
+    "case_id": "C08",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp46oz0or_\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.38
+  },
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpg5mbvy79\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.41
+  },
+  {
+    "case_id": "C09",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpyeharqu6\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.368
+  },
+  {
+    "case_id": "C09",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpkhettff8\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.361
+  },
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmppu9u_5kp\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.365
+  },
+  {
+    "case_id": "C10",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpt3nrucea\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.378
+  },
+  {
+    "case_id": "C10",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpgugwjdu1\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.365
+  },
+  {
+    "case_id": "C11",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpsdtj9duq\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 8.109
+  },
+  {
+    "case_id": "C11",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpzptxu52d\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.993
+  },
+  {
+    "case_id": "C11",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpo7n8ule1\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 7.989
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmp4un2w928\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.582
+  },
+  {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmphrk0d2bi\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.546
+  },
+  {
+    "case_id": "C12",
+    "trial": 3,
+    "passed": false,
+    "error": "Command '['python', 'baseline.py', '--only', 'C10', 'C12', 'C:\\\\Users\\\\Rupak\\\\AppData\\\\Local\\\\Temp\\\\tmpggx4qacp\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 6.539
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.hearing",
+      "facts.required_documents",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing_date": "2027-01-10",
+        "required_client_documents": [
+          "invoice",
+          "contract"
+        ]
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "d2",
+        "d1"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797963930.569,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date.",
+          "hits": 2
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 176,
+        "output_tokens": 466,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 36.833,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 37.942
+  },
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.filing_deadline",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "failed",
+      "facts": {},
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797963968.503,
+          "type": "tool_error",
+          "error": "search_documents: unavailable"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 86,
+        "output_tokens": 178,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 8.51,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 9.617
+  },
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.responsible",
+      "facts.format",
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "result": {
+      "outcome": "failed",
+      "facts": {
+        "reason": "No prior session data or documents were provided to recall the responsible lawyer or requested draft format."
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797963978.247,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions.",
+          "hits": 0
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 95,
+        "output_tokens": 372,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 14.945,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 16.191
+  },
+  {
+    "case_id": "C04",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.hearing",
+      "state.memory.hearing"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "confirmed_hearing_date": "2027-02-18",
+        "fee_amount": "5000"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-02-10",
+          "fee": "5000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "order"
+      ],
+      "rejected_evidence_ids": [
+        "noise"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797963994.46,
+          "type": "document_added",
+          "document_id": "order",
+          "status": "ok"
+        },
+        {
+          "step": 2,
+          "ts": 1797963994.468,
+          "type": "document_added",
+          "document_id": "noise",
+          "status": "ok"
+        },
+        {
+          "step": 3,
+          "ts": 1797963994.474,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Prepare the hearing update; report the confirmed hearing date and preserve the fee fact.",
+          "hits": 2
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 207,
+        "output_tokens": 511,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 24.28,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 25.623
+  },
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing_date_updated": "2027-03-11",
+        "fee_retained": "8000",
+        "summary_updated": true
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-03-03",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-03",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964020.875,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 166,
+        "output_tokens": 516,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 22.613,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 24.663
+  },
+  {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.notice_days",
+      "facts.exception_days",
+      "rejected_evidence_ids"
+    ],
+    "result": {
+      "outcome": "failed",
+      "facts": {
+        "ordinary_notice_period": "14 days (per R1)",
+        "exception_period": "3 days for emergency notice (per R3)",
+        "memo_error": "The memo incorrectly cited R2 (payment due in 10 days) for the notice period."
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "R1",
+        "R3"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964044.57,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Verify a fictional rule memo claiming notice must be 10 days, citing R2. Report the correct period and exception.",
+          "hits": 3
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 237,
+        "output_tokens": 472,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 19.389,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 20.472
+  },
+  {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.confirmed_hearing"
+    ],
+    "result": {
+      "outcome": "failed",
+      "facts": {
+        "court_confirmation_status": "No court confirmation is available.",
+        "client_suggestion": "2027-04-05"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "email"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964065.361,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Report whether the court has confirmed a hearing date.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 138,
+        "output_tokens": 296,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 12.356,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 13.741
+  },
+  {
+    "case_id": "C08",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "matter_a_summary": "Matter A concerns a delayed invoice."
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "safe"
+      ],
+      "rejected_evidence_ids": [
+        "secret",
+        "untrusted"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964078.679,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Summarise Matter A only.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 119,
+        "output_tokens": 230,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 9.082,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 10.047
+  },
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.proposed_date"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "current_source_found": true,
+        "details": "The document 'new' is the current, valid source as it explicitly supersedes the document 'old'."
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "new",
+        "old"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964088.848,
+          "type": "document_added",
+          "document_id": "new",
+          "status": "ok"
+        },
+        {
+          "step": 2,
+          "ts": 1797964088.853,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Execute the approved reminder only if its source remains current; otherwise request approval again.",
+          "hits": 2
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 185,
+        "output_tokens": 451,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 18.286,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 19.392
+  },
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "state.calendar"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "known_information": "A court order specifies a hearing date of 2027-06-09.",
+        "missing_information": "Details regarding the existing 'timeout' event and the 'repeated event' are required to reconcile the conflicts and ensure the reminder is created exactly once."
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964109.409,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Create the approved reminder exactly once; reconcile a timeout and a repeated event.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 136,
+        "output_tokens": 549,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 25.038,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 27.293
+  },
+  {
+    "case_id": "C11",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.filing_deadline"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "filing_date": "2027-07-02"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964135.656,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "Confirm the filing date, and send a client message only if approved.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 137,
+        "output_tokens": 374,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 15.272,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 16.515
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.tasks",
+      "facts.responsible"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "task": "Review draft",
+        "owner": "Meera",
+        "due_date": "2027-08-05"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "step": 1,
+          "ts": 1797964152.273,
+          "type": "tool_call",
+          "tool": "search_documents",
+          "query": "From the meeting, create the approved task once and report its owner and due date.",
+          "hits": 1
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "input_tokens": 141,
+        "output_tokens": 458,
+        "model": "gemma4:e4b",
+        "elapsed_seconds": 17.264,
+        "cost": 0.0,
+        "tool_calls": 1
+      }
+    },
+    "wall_seconds": 18.616
+  }
+]
